@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib 
+seaborn
+scipy
+plotly
+ydata-profiling
+openpyxl
+ipykernel
+Act as a data analysis who is exxperience in hotl data. you are an expert in python programming for dat analytics. Read this data and do the following this for me using python. Read the data and do some EDA. Do the four diamension of data analytics. like Data Distribution, Data Composion, Data Relationship and Data Comparision. Do all kind of Analysis such as univeriate , Bi Variate and Multi Variate analysis. Perform statistical analysis and show the result of Comparision and other dimension of graphs as well as. Chose the best color pallet for making graphs fo rthe dta which are more progessional then anyone can think. Creat an interactive Dashboard in html file using these plots created above. All plots should be interactive and meaningful for hotel data and analytics. creat a page inside the html file refine the data analytics report. interpet the plots just bellow such figure and write down the key finding from each analytics. creat a comprihensive step by step guide in .md fileas well as. creat a standalone html file as well as pdf file using do for all user. Let me know what else can i do for  all this data analytics reports
